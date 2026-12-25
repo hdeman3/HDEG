@@ -7,7 +7,6 @@
 开源地址：<https://github.com/hdeman3/HDEG>
 
 
-https://t.me/+SbJNcKTLKxw0YmRl 问题收集和交流
 
 ---
 
